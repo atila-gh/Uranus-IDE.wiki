@@ -24,13 +24,16 @@ It supports Unicode natively and handles RTL scripts with precision, making it i
 - **Kurdish (Sorani dialect)**  
 - **Divehi (Maldivian)**  
 - **Yiddish**
+
 <img width="959" height="506" alt="Image" src="https://github.com/user-attachments/assets/a07e3d4c-efce-453c-bcba-d71da5b41375" />
-> ⚠️ **Why Uranus?**  
-> The creation of Uranus IDE was directly motivated by the lack of proper RTL support in mainstream tools like Jupyter.
+
+
+## ⚠️ **Why Uranus?**  
+ The creation of Uranus IDE was directly motivated by the lack of proper RTL support in mainstream tools like Jupyter.
  Despite its popularity, Jupyter has long overlooked the needs of developers working in right-to-left languages.
  Uranus aims to fill this gap by offering a truly RTL-aware Python IDE.  
->  
-> We hope this project becomes a collaborative platform for developers from RTL language communities to contribute, extend, and
+  
+ We hope this project becomes a collaborative platform for developers from RTL language communities to contribute, extend, and
  benefit from a tool that finally speaks their language — both literally and structurally.
 
 ---
