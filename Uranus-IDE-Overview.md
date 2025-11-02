@@ -1,6 +1,8 @@
 
 # Uranus IDE — Multilingual, RTL-Friendly Python Environment
 
+
+<img width="959" height="505" alt="Image" src="https://github.com/user-attachments/assets/63f0d601-2ceb-4c4f-8f38-0c375612a02c" />
 **Uranus IDE** is a lightweight, extensible Python development environment inspired by Jupyter and built with PyQt5. It offers a modular, cell-based interface for writing, executing, and documenting Python code — with full support for multilingual workflows and right-to-left (RTL) languages.
 
 ---
