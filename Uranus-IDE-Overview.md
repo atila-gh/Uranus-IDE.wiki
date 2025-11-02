@@ -50,6 +50,9 @@ It supports Unicode natively and handles RTL scripts with precision, making it i
 
 ---
 
+<img width="1919" height="1007" alt="Image" src="https://github.com/user-attachments/assets/2966022f-bec2-49d1-b67f-b2ad47872a16" />
+
+
 ## 📈 Optimized for Search & Discoverability
 
 Uranus IDE is indexed with multilingual keywords to improve visibility in global search engines.
