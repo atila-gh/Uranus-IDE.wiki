@@ -7,6 +7,9 @@
 
 ---
 
+<img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/53ee9009-23ad-41bd-8a1f-49ee2cb7545e" />
+
+
 ## 🌍 Built for Global Developers
 
 Uranus IDE is designed to empower developers, educators, and students across the world. 
