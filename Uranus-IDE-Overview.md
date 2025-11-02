@@ -8,7 +8,8 @@
 
 ## 🌍 Built for Global Developers
 
-Uranus IDE is designed to empower developers, educators, and students across the world. It supports Unicode natively and handles RTL scripts with precision, making it ideal for communities working in:
+Uranus IDE is designed to empower developers, educators, and students across the world. 
+It supports Unicode natively and handles RTL scripts with precision, making it ideal for communities working in:
 
 - **Persian (Farsi)**  
 - **Arabic**  
@@ -21,9 +22,12 @@ Uranus IDE is designed to empower developers, educators, and students across the
 - **Yiddish**
 
 > ⚠️ **Why Uranus?**  
-> The creation of Uranus IDE was directly motivated by the lack of proper RTL support in mainstream tools like Jupyter. Despite its popularity, Jupyter has long overlooked the needs of developers working in right-to-left languages. Uranus aims to fill this gap by offering a truly RTL-aware Python IDE.  
+> The creation of Uranus IDE was directly motivated by the lack of proper RTL support in mainstream tools like Jupyter.
+ Despite its popularity, Jupyter has long overlooked the needs of developers working in right-to-left languages.
+ Uranus aims to fill this gap by offering a truly RTL-aware Python IDE.  
 >  
-> We hope this project becomes a collaborative platform for developers from RTL language communities to contribute, extend, and benefit from a tool that finally speaks their language — both literally and structurally.
+> We hope this project becomes a collaborative platform for developers from RTL language communities to contribute, extend, and
+ benefit from a tool that finally speaks their language — both literally and structurally.
 
 ---
 
@@ -41,7 +45,8 @@ Uranus IDE is designed to empower developers, educators, and students across the
 
 ## 📈 Optimized for Search & Discoverability
 
-Uranus IDE is indexed with multilingual keywords to improve visibility in global search engines. Developers searching for:
+Uranus IDE is indexed with multilingual keywords to improve visibility in global search engines.
+ Developers searching for:
 
 - "Python IDE with Persian support"  
 - "RTL-friendly code editor"  
