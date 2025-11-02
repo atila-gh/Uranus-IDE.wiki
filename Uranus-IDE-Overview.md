@@ -6,6 +6,8 @@
 **Uranus IDE** is a lightweight, extensible Python development environment inspired by Jupyter and built with PyQt5. It offers a modular, cell-based interface for writing, executing, and documenting Python code — with full support for multilingual workflows and right-to-left (RTL) languages.
 
 ---
+<img width="959" height="503" alt="Image" src="https://github.com/user-attachments/assets/94e20d8c-8cf6-4ddf-b40d-788e8f3ca1be" />
+
 
 <img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/53ee9009-23ad-41bd-8a1f-49ee2cb7545e" />
 
